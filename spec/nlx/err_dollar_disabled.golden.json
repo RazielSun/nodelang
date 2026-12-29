@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0007", "offset": 0, "length": 1, "message": "'$' names are not enabled in this environment"}
+  ]
+}

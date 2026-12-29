@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(and:bool (>:bool Speed:number 1:number) falling:bool)",
+  "formatted": "Speed > 1 and falling",
+  "program": {
+  "version": 1,
+  "env_hash": "b299b38d83541328",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 0, "b": 0, "span": [0, 5]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [8, 1]},
+    {"op": "gt", "a": 0, "b": 0, "span": [0, 9]},
+    {"op": "jump_if_false_keep", "a": 0, "b": 5, "span": [0, 21]},
+    {"op": "load_slot", "a": 1, "b": 0, "span": [14, 7]}
+  ],
+  "constants": ["1"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "speed=2 Falling=true", "status": "ok", "value": "true"},
+    {"slots": "speed=0.5 Falling=true", "status": "ok", "value": "false"}
+  ]
+}

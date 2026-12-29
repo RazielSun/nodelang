@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0006", "offset": 0, "length": 5, "message": "invalid number '12abc'"}
+  ]
+}

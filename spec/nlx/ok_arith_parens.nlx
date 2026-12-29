@@ -1,0 +1,2 @@
+#env env_core.json
+(1 + 2) * 3 == 9

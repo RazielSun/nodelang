@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool Target:ref? Other:ref)",
+  "formatted": "Target == Other",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 9, "b": 0, "span": [0, 6]},
+    {"op": "load_slot", "a": 10, "b": 0, "span": [10, 5]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 15]}
+  ],
+  "constants": [],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Target=#1 Other=#1", "status": "ok", "value": "true"},
+    {"slots": "Target=#1 Other=#2", "status": "ok", "value": "false"}
+  ]
+}

@@ -1,0 +1,3 @@
+a = Box(size: 1)
+b = Mountain(a, height: 2)  # crlf
+output b

@@ -1,0 +1,6 @@
+#! nodelang 0.5 quest
+# A made-up "quest" dialect: NodeLang gives the syntax, quest.cpp gives it a meaning.
+
+note = Step("Read the note")
+key = Step("Find the key", after: note, when: HasLamp or Courage > 5)
+door = Step("Open the door", after: key, reward: 50)

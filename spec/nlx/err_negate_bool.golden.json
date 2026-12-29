@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0029", "offset": 0, "length": 8, "message": "cannot apply '-' to bool"}
+  ]
+}

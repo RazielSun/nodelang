@@ -1,0 +1,10 @@
+# graph-level declarations (params, input/output pins) and output wiring
+param Density: "Float" = 0.5
+param Meshes: "Array<SoftObject:/Script/Engine.StaticMesh>"
+input Surface: "Surface"
+input PointsIn: "Point" = "Points In"
+output Points: "Point" = "Points Out"
+pts  = SurfaceSampler(input.Surface, PointsPerSquaredMeter: 0.05)
+keep = DensityFilter(pts.Out, LowerBound: 0.4)
+output keep -> Points
+output pts

@@ -1,0 +1,3 @@
+#env env_core.json
+#slots Intent=Idle Idle=true
+Intent == Idle and Idle

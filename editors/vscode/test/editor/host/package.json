@@ -1,0 +1,7 @@
+{
+  "name": "nodelang-test-host",
+  "description": "Empty extension the packaged editor test starts VS Code with; the extension under test is the installed .vsix.",
+  "version": "0.0.0",
+  "publisher": "test",
+  "engines": { "vscode": "^1.80.0" }
+}

@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0015", "offset": 0, "length": 12, "message": "cannot apply '==' to number and string"}
+  ]
+}

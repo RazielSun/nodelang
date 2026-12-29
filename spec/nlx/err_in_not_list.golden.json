@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0020", "offset": 0, "length": 14, "message": "'in' expects a list or a range of constants"}
+  ]
+}

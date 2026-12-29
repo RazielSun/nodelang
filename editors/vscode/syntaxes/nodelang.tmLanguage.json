@@ -1,0 +1,40 @@
+{
+  "scopeName": "source.nodelang",
+  "patterns": [
+    { "match": "\\A(#!)\\s*(nodelang)\\s+(\\d+\\.\\d+)(?:\\s+([A-Za-z_][A-Za-z0-9_.]*)(?:\\s+(\\d+))?)?\\s*$",
+      "name": "meta.header.nodelang",
+      "captures": {
+        "1": { "name": "punctuation.definition.header.nodelang" },
+        "2": { "name": "keyword.other.header.nodelang" },
+        "3": { "name": "constant.numeric.version.nodelang" },
+        "4": { "name": "entity.name.namespace.dialect.nodelang" },
+        "5": { "name": "constant.numeric.version.nodelang" } } },
+    { "name": "comment.line.shebang.nodelang", "match": "^#!.*$" },
+    { "name": "comment.block.documentation.nodelang", "match": "^\\s*##.*$" },
+    { "name": "comment.line.number-sign.nodelang", "match": "#.*$" },
+    { "name": "string.quoted.triple.nodelang", "begin": "\"\"\"", "end": "\"\"\"" },
+    { "name": "string.quoted.double.nodelang", "match": "\"(?:[^\"\\\\]|\\\\.)*\"" },
+    { "name": "string.quoted.single.nlx.nodelang", "match": "'(?:[^'\\\\]|\\\\.)*'" },
+    { "match": "^\\s*(param|input|output)\\b", "captures": { "1": { "name": "storage.type.declaration.nodelang" } } },
+    { "name": "keyword.other.pos.nodelang", "match": "@pos\\b" },
+    { "name": "variable.language.any-source.nodelang", "match": "^\\s*\\*(?=\\s*->)" },
+    { "name": "keyword.operator.edge.nodelang", "match": "->" },
+    { "name": "keyword.operator.word.nodelang", "match": "\\b(?:and|or|not|in)\\b" },
+    { "name": "keyword.operator.comparison.nodelang", "match": "==|!=|<=|>=|&&|\\|\\||[<>!]" },
+    { "name": "keyword.operator.arithmetic.nodelang", "match": "(?<![A-Za-z0-9_\\-])[+*%](?![A-Za-z0-9_])|(?<=\\s)[-/](?=\\s)" },
+    { "name": "constant.other.path.nodelang", "match": "(?<![A-Za-z0-9_)\\]])/[A-Za-z0-9_][A-Za-z0-9_/.\\-]*" },
+    { "name": "constant.numeric.nodelang", "match": "(?<![A-Za-z0-9_])-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)(?:[eE][+-]?\\d+)?\\b" },
+    { "name": "constant.language.boolean.nodelang", "match": "\\b(?:true|false)\\b" },
+    { "name": "variable.other.dollar.nodelang", "match": "\\$[A-Za-z_][A-Za-z0-9_.]*" },
+    { "name": "variable.language.empty-slot.nodelang", "match": "\\b_\\b" },
+    { "match": "\\b([A-Za-z_][A-Za-z0-9_]*(?:-[A-Za-z0-9_]+)*(?:\\.[A-Za-z_][A-Za-z0-9_]*(?:-[A-Za-z0-9_]+)*)*)\\s*(:)(?!:)",
+      "captures": { "1": { "name": "variable.parameter.nodelang" } } },
+    { "match": "^\\s*([A-Za-z_][A-Za-z0-9_]*(?:-[A-Za-z0-9_]+)*)\\s*(=)(?!=)\\s*([A-Za-z_][A-Za-z0-9_.]*(?:-[A-Za-z0-9_]+)*)?",
+      "captures": {
+        "1": { "name": "entity.name.tag.nodelang" },
+        "2": { "name": "keyword.operator.assignment.nodelang" },
+        "3": { "name": "entity.name.function.nodelang" } } },
+    { "match": "\\b([A-Za-z_][A-Za-z0-9_.]*(?:-[A-Za-z0-9_]+)*)\\s*(\\(|\\{)",
+      "captures": { "1": { "name": "entity.name.function.nodelang" } } }
+  ]
+}

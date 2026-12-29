@@ -1,0 +1,4 @@
+#env env_core.json
+#slots Label=#1
+#slots Label=#7
+Label in ['a', 'b']

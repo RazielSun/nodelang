@@ -1,0 +1,9 @@
+a = node() """
+	Tabbed fence is kept exactly
+	  two spaces kept
+
+	"""
+b = node() """
+    four-space fence
+      two kept
+    """

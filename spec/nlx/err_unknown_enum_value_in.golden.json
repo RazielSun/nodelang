@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0014", "offset": 19, "length": 6, "message": "unknown value 'Wander' for enum 'Intent'"}
+  ]
+}

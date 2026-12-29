@@ -1,0 +1,3 @@
+#env env_core.json
+#slots Speed=3
+Speed gt 1 and Speed le 9 and Speed ne 5 and Speed eq Speed

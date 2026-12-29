@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(in:bool Speed:number (range 3:number 10:number))",
+  "formatted": "Speed in 3..10",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "load_slot", "a": 5, "b": 0, "span": [0, 5]},
+    {"op": "in_range", "a": 2, "b": 0, "span": [0, 14]}
+  ],
+  "constants": ["3", "10"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Speed=3", "status": "ok", "value": "true"},
+    {"slots": "Speed=10", "status": "ok", "value": "true"},
+    {"slots": "Speed=11", "status": "ok", "value": "false"}
+  ]
+}

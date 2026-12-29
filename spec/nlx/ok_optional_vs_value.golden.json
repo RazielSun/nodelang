@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool MaybeNum:number? 2:number)",
+  "formatted": "MaybeNum == 2",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 11, "b": 0, "span": [0, 8]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [12, 1]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 13]}
+  ],
+  "constants": ["2"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "MaybeNum=2", "status": "ok", "value": "true"}
+  ]
+}

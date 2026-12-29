@@ -1,0 +1,6 @@
+#! nodelang 0.5
+bad_map = T(vars: {a 1, b: 2})
+bad_list = T(roles: [a, , b])
+no_parens = T
+unclosed = T(when: (a and
+next = T()

@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "Falling:bool",
+  "formatted": "Falling",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "load_slot", "a": 0, "b": 0, "span": [4, 7]}
+  ],
+  "constants": [],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Falling=true", "status": "ok", "value": "true"}
+  ]
+}

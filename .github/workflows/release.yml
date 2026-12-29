@@ -1,0 +1,64 @@
+# Copyright (c) 2026 Aleksandr Kardakov. Licensed under the MIT License. See LICENSE.
+# A tag vX.Y.Z: check it matches version.hpp and the changelog, build a VS Code package per platform (each carries its
+# own nodelang tool), and open a DRAFT release with them and the changelog section. Publishing the draft is manual.
+name: release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: The tag, version.hpp and CHANGELOG.md agree
+        run: |
+          version=$(sed -n 's/^#define NODELANG_VERSION_STRING "\(.*\)"/\1/p' include/nodelang/version.hpp)
+          [ "$GITHUB_REF_NAME" = "v$version" ] || { echo "tag $GITHUB_REF_NAME, version.hpp $version"; exit 1; }
+          grep -q "^## $version - [0-9-]*$" CHANGELOG.md || { echo "no dated heading for $version in CHANGELOG.md"; exit 1; }
+
+  vsix:
+    needs: check
+    strategy:
+      matrix:
+        include:
+          - { os: ubuntu-24.04, target: linux-x64 }
+          - { os: windows-latest, target: win32-x64 }
+          - { os: macos-latest, target: darwin-arm64 }
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: editors/vscode/package.sh --target ${{ matrix.target }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vsix-${{ matrix.target }}
+          path: editors/vscode/dist/*.vsix
+
+  draft:
+    needs: vsix
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=${GITHUB_REF_NAME#v}
+          awk -v v="$version" '$0 ~ "^## "v" " {on=1; next} /^## / {on=0} on' CHANGELOG.md > notes.md
+          gh release create "$GITHUB_REF_NAME" --draft --title "nodelang $version" --notes-file notes.md dist/*.vsix

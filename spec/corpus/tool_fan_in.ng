@@ -1,0 +1,13 @@
+# Hand-written: one source read by many nodes, nodes with several inputs, and negative / fractional numbers.
+param Radius: "Double" = 1200.5
+input Path: "Spline"
+output Kept: "Points"
+output Dropped: "Points"
+
+samples1 = SampleSpline(input.Path, Step: 0.25, Mode: Distance)
+near1 = FilterDistance(samples1, Max: 1200.5, bInvert: false)
+far1 = FilterDistance(samples1, Max: 1200.5, bInvert: true)
+noise1 = Noise(samples1, Scale: 0.002, Bias: -0.35, Seed: -99)
+merge1 = Merge(near1, far1, noise1)
+diff1 = Difference(merge1, near1, noise1, Function: Binary)
+reduce1 = Reduce(diff1, merge1, Ratio: 1.5, bPassEmpty: true)

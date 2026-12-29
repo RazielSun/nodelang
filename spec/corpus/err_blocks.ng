@@ -1,0 +1,13 @@
+}
+outer = Group() {
+  a = A(x: 1
+  }
+b = B()
+dup = Group() {
+  q = Q()
+  q = Q()
+  q ->
+  r -> s (when: )
+}
+unclosed = Group() {
+  z = Z()

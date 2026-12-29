@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(or:bool ShouldMove:bool (<:bool time_remaining:number 0.15:number))",
+  "formatted": "ShouldMove or time_remaining < 0.15",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 1, "b": 0, "span": [0, 10]},
+    {"op": "jump_if_true_keep", "a": 0, "b": 5, "span": [0, 36]},
+    {"op": "load_slot", "a": 4, "b": 0, "span": [14, 14]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [32, 4]},
+    {"op": "lt", "a": 0, "b": 0, "span": [14, 22]}
+  ],
+  "constants": ["0.15"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "time_remaining=0.1", "status": "ok", "value": "true"}
+  ]
+}

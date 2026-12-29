@@ -1,0 +1,3 @@
+#env env_core.json
+#slots Temper=Angry
+Temper == Angry

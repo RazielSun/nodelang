@@ -1,0 +1,8 @@
+#! nodelang 0.4 directorlab.config
+# a header on the first line only
+intro = node(trigger: Start) """
+  Commander: Squad, this is Command.
+
+  -> Move out.
+  """
+#! not a header here, an ordinary comment

@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0004", "offset": 8, "length": 2, "message": "'&&' is not an NLX operator; write 'and'"}
+  ]
+}

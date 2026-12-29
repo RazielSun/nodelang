@@ -1,0 +1,4 @@
+#env env_icase.json
+#slots State=Running
+#slots State=Idle
+State == running or STATE in [IDLE]

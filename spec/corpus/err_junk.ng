@@ -1,0 +1,8 @@
+a = Box(size: 1) ;
+? what
+b = Box(size: §2)
+c = Box(x: 1) @foo(1, 2)
+a = Box()
+d = (1)
+e = Box(k: )
+output

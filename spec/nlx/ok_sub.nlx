@@ -1,0 +1,3 @@
+#env env_core.json
+#slots Speed=3
+Speed - 1 == 2

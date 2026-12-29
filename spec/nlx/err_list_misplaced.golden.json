@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0026", "offset": 0, "length": 6, "message": "a list is allowed only after 'in' or as the whole expression"}
+  ]
+}

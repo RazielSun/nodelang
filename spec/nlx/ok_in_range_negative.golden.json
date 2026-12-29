@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(in:bool Speed:number (range (neg:number 5:number) (neg:number 1:number)))",
+  "formatted": "Speed in -5..-1",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "load_slot", "a": 5, "b": 0, "span": [0, 5]},
+    {"op": "in_range", "a": 2, "b": 0, "span": [0, 15]}
+  ],
+  "constants": ["-5", "-1"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Speed=-2", "status": "ok", "value": "true"}
+  ]
+}

@@ -1,0 +1,7 @@
+# literal kinds, escapes, UTF-8 (дерево 🌲) in strings and comments
+a = Node(-1.5, 2e-3, .5, -0.25e+2, k1: -7, k2: 1E5)
+b = Node(s: "quote \" backslash \\ tab \t nl \n", u: "дерево 🌲", e: "")
+c = Node(t: true, f: false, w: Random, r: a.Out, slot: _)
+d = Node(a, _, c.Inside, named: b)
+kebab-name = Node(in-point: a, out-x: b-2, n: -3, x: a-1)
+a->kebab-name

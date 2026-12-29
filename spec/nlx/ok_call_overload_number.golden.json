@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool (+:number (call pick:number 'A':string) 1:number) 8:number)",
+  "formatted": "pick('A') + 1 == 8",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [5, 3]},
+    {"op": "call", "a": 2, "b": 1, "span": [0, 9]},
+    {"op": "push_const", "a": 0, "b": 1, "span": [12, 1]},
+    {"op": "add", "a": 0, "b": 0, "span": [0, 13]},
+    {"op": "push_const", "a": 0, "b": 2, "span": [17, 1]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 18]}
+  ],
+  "constants": ["str#0", "1", "8"],
+  "strings": ["A"]
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "true"}
+  ]
+}

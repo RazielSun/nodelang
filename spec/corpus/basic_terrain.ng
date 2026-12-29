@@ -1,0 +1,17 @@
+# Terrain with scattered trees and rocks (Houdini-style SOP chain).
+# Text is the source of truth; open "NodeLang: Open Graph to the Side" for the node view.
+
+terrain = grid(size: 50, rows: 64, cols: 64)
+hills   = mountain(terrain, height: 4, freq: 0.3, seed: 7)   # main relief
+tint    = color(hills, rgb: "0.3 0.5 0.2")
+
+# scattering
+pts   = scatter(hills, count: 400, seed: 3)
+tree  = file(path: "assets/tree.bgeo")
+small = transform(tree, s: 0.4)
+trees = copy_to_points(small, pts, pack: true)
+rock  = sphere(radius: 0.6)
+rocks = copy_to_points(rock, pts)
+
+all = merge(tint, trees, rocks)
+output all

@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(and:bool (>=:bool $gold:number 100:number) (not:bool $north_ordered:bool))",
+  "formatted": "$gold >= 100 and not $north_ordered",
+  "program": {
+  "version": 1,
+  "env_hash": "51eb90104768f8df",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 0, "b": 0, "span": [0, 5]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [9, 3]},
+    {"op": "ge", "a": 0, "b": 0, "span": [0, 12]},
+    {"op": "jump_if_false_keep", "a": 0, "b": 6, "span": [0, 35]},
+    {"op": "load_slot", "a": 1, "b": 0, "span": [21, 14]},
+    {"op": "not", "a": 0, "b": 0, "span": [17, 18]}
+  ],
+  "constants": ["100"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "$gold=120 $north_ordered=false", "status": "ok", "value": "true"}
+  ]
+}

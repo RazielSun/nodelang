@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool (*:number (+:number 1:number 2:number) 3:number) 9:number)",
+  "formatted": "(1 + 2) * 3 == 9",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [1, 10]},
+    {"op": "push_const", "a": 0, "b": 1, "span": [15, 1]},
+    {"op": "eq", "a": 0, "b": 0, "span": [1, 15]}
+  ],
+  "constants": ["9", "9"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "true"}
+  ]
+}

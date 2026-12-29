@@ -1,0 +1,18 @@
+# An allow-list: the .vsix holds what runs, nothing for building or testing.
+**
+!package.json
+!README.md
+!CHANGELOG.md
+!LICENSE
+!THIRD_PARTY_NOTICES.md
+!images/icon.png
+!language-configuration.json
+!syntaxes/**
+!media/**
+!out/src/**
+!bin/**
+!node_modules/elkjs/package.json
+!node_modules/elkjs/LICENSE.md
+!node_modules/elkjs/lib/elk.bundled.js
+!node_modules/elkjs/lib/elk-api.js
+**/*.map

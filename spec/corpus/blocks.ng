@@ -1,0 +1,20 @@
+# 0.3: anonymous sections, nested blocks with their own name scope, edge statements
+animantis(version: 2)
+inputs {
+  Speed   = float(source: pawn.ground_speed)
+  Falling = bool(source: pawn.is_falling)
+}
+graph(output: Main) {
+  Idle = sequence(asset: IdleClip, loop: true)
+  Main = state_machine(entry: Idle) {
+    Idle = state(Idle)                         # same name as the outer node: separate scope
+    Move = state(pose: MoveP)
+    Idle -> Move (when: "Speed > 10", blend: 0.2)
+    Move -> Idle (when: "Speed <= 10")
+    Move -> Idle
+    * -> Idle (when: "Falling", blend: 0.1)    # any-state edge
+  }
+  Empty = state_machine(entry: X) {
+  }
+  Inline = Box() { a = A() }
+}

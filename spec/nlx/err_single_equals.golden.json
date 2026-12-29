@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0001", "offset": 6, "length": 1, "message": "unexpected character '='"}
+  ]
+}

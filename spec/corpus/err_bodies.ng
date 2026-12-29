@@ -1,0 +1,6 @@
+x = node() """ text on the opening line
+y = node(k: """
+"""
+z = node() """
+never closed
+w = node()

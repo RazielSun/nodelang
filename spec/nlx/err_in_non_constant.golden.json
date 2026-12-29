@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0028", "offset": 10, "length": 5, "message": "list and range members must be constants"}
+  ]
+}

@@ -1,0 +1,12 @@
+# A block after a body opens on the line after the closing fence; edges take bodies too
+x = node(k: 1) """
+  text line
+  """
+{
+  child = leaf()
+}
+a = node()
+b = node()
+a -> b """
+  edge body
+  """

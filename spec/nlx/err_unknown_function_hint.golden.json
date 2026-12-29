@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0009", "offset": 0, "length": 6, "message": "unknown function 'abz' (did you mean 'abs'?)"}
+  ]
+}

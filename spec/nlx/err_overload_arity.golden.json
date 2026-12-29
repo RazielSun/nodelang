@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0010", "offset": 0, "length": 9, "message": "no overload of 'abs' accepts (number, number)"}
+  ]
+}

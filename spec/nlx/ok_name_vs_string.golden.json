@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool Name:name 'Fire':name)",
+  "formatted": "Name == 'Fire'",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 7, "b": 0, "span": [0, 4]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [8, 6]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 14]}
+  ],
+  "constants": ["name#0"],
+  "strings": ["Fire"]
+},
+  "evals": [
+    {"slots": "Name=#0", "status": "ok", "value": "true"}
+  ]
+}

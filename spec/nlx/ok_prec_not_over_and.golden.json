@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(and:bool (not:bool Falling:bool) ShouldMove:bool)",
+  "formatted": "not Falling and ShouldMove",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "load_slot", "a": 0, "b": 0, "span": [4, 7]},
+    {"op": "not", "a": 0, "b": 0, "span": [0, 11]},
+    {"op": "jump_if_false_keep", "a": 0, "b": 4, "span": [0, 26]},
+    {"op": "load_slot", "a": 1, "b": 0, "span": [16, 10]}
+  ],
+  "constants": [],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Falling=false ShouldMove=true", "status": "ok", "value": "true"}
+  ]
+}

@@ -1,0 +1,7 @@
+grid = CreatePointsGrid(
+    GridExtents: "(X=500,Y=500,Z=0)",
+    CellSize: "(X=50,Y=50,Z=50)",
+)   @pos(0, 0)
+spawn = StaticMeshSpawner(grid,
+          MeshSelectorParameters.MeshEntries: "((Descriptor=(StaticMesh=\"/Engine/BasicShapes/Cube.Cube\")))")  @pos(400, -120.5)
+output spawn

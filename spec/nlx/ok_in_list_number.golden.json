@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(in:bool Speed:number (list:list<number> 1:number 2:number 3:number))",
+  "formatted": "Speed in [1, 2, 3]",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "load_slot", "a": 5, "b": 0, "span": [0, 5]},
+    {"op": "in_list", "a": 3, "b": 0, "span": [0, 18]}
+  ],
+  "constants": ["1", "2", "3"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Speed=2", "status": "ok", "value": "true"},
+    {"slots": "Speed=5", "status": "ok", "value": "false"}
+  ]
+}

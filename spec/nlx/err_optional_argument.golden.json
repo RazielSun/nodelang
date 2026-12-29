@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0017", "offset": 4, "length": 8, "message": "'MaybeNum' may be none; only '== none' and '!= none' accept an optional value"}
+  ]
+}

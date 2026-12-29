@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool (call abs:number (call abs:number (neg:number 3:number))) 3:number)",
+  "formatted": "abs(abs(-3)) == 3",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [8, 2]},
+    {"op": "call", "a": 0, "b": 1, "span": [4, 7]},
+    {"op": "call", "a": 0, "b": 1, "span": [0, 12]},
+    {"op": "push_const", "a": 0, "b": 1, "span": [16, 1]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 17]}
+  ],
+  "constants": ["-3", "3"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "true"}
+  ]
+}

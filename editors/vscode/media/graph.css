@@ -1,0 +1,71 @@
+/* Copyright (c) 2026 Aleksandr Kardakov. Licensed under the MIT License. See LICENSE. */
+
+/* NodeLang graph view. Colours come from the VS Code theme variables, so light, dark and high-contrast all work. */
+html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: var(--vscode-editor-background); color: var(--vscode-editor-foreground); font-family: var(--vscode-editor-font-family, monospace); font-size: 12px; }
+#bar { display: flex; gap: 12px; white-space: nowrap; overflow: hidden; align-items: center; padding: 4px 8px; border-bottom: 1px solid var(--vscode-panel-border); font-family: var(--vscode-font-family); }
+#bar button { background: var(--vscode-button-secondaryBackground); color: var(--vscode-button-secondaryForeground); border: none; padding: 2px 10px; cursor: pointer; }
+#title { font-weight: bold; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex-shrink: 1; }
+#bar label, #bar button { flex-shrink: 0; }
+#status, #readCount { opacity: 0.7; }
+#banner { padding: 4px 8px; background: var(--vscode-inputValidation-errorBackground); border-bottom: 1px solid var(--vscode-inputValidation-errorBorder); cursor: pointer; font-family: var(--vscode-font-family); }
+#main { display: flex; height: calc(100% - 30px); }
+#canvas { flex: 1 1 auto; min-width: 0; height: 100%; cursor: grab; display: block; }
+#side { flex: 0 0 34%; max-width: 420px; min-width: 220px; overflow-y: auto; border-left: 1px solid var(--vscode-panel-border); font-family: var(--vscode-font-family); font-size: 12px; padding: 4px 0; }
+#side .section { padding: 4px 8px 6px; border-bottom: 1px solid var(--vscode-panel-border); }
+#side .section.current { background: var(--vscode-list-inactiveSelectionBackground, var(--vscode-editorWidget-background)); }
+#side .section-title { font-weight: bold; cursor: pointer; }
+#side .section-note { opacity: 0.65; margin-left: 6px; font-weight: normal; }
+#side .item { padding: 2px 0 2px 10px; cursor: pointer; white-space: normal; line-height: 1.35; }
+#side .item:hover, #side .section-title:hover { color: var(--vscode-textLink-activeForeground, var(--vscode-focusBorder)); }
+#side .item.warning { color: var(--vscode-editorWarning-foreground, var(--vscode-charts-yellow)); }
+#side .item.detail { opacity: 0.7; padding-left: 22px; font-size: 11px; }
+#canvas:active { cursor: grabbing; }
+
+text { fill: var(--vscode-editor-foreground); pointer-events: none; white-space: pre; }
+.block rect { fill: var(--vscode-editorWidget-background); stroke: var(--vscode-editorWidget-border, var(--vscode-panel-border)); stroke-width: 1; }
+.block.depth1 rect { fill: var(--vscode-sideBar-background, var(--vscode-editorWidget-background)); }
+.block.depth2 rect, .block.depth3 rect { fill: var(--vscode-editor-background); }
+.block .block-title { font-weight: bold; pointer-events: auto; cursor: pointer; }
+.block .block-type { opacity: 0.65; }
+.block.current rect { stroke: var(--vscode-focusBorder); stroke-width: 2; }
+
+.box { cursor: pointer; }
+.box rect { fill: var(--vscode-editor-background); stroke: var(--vscode-editorWidget-border, var(--vscode-panel-border)); stroke-width: 1; }
+.box:hover rect { stroke: var(--vscode-focusBorder); }
+.box.current rect { stroke: var(--vscode-focusBorder); stroke-width: 2.5; }
+.box .title { font-weight: bold; }
+.box .type { fill: var(--vscode-symbolIcon-functionForeground, var(--vscode-editor-foreground)); }
+.box .row { opacity: 0.8; font-size: 11px; }
+.box.kind-param rect, .box.kind-input rect { stroke: var(--vscode-charts-blue); }
+.box.kind-output rect { stroke: var(--vscode-charts-green); }
+.box.kind-any rect { stroke-dasharray: 4 3; }
+.box.folded rect { fill: var(--vscode-editorWidget-background); }
+.fold { pointer-events: auto; cursor: pointer; opacity: 0.8; }
+.fold:hover { opacity: 1; fill: var(--vscode-focusBorder); }
+.block .row { opacity: 0.75; font-size: 11px; }
+
+.edge { cursor: pointer; }
+.edge .hit { fill: none; stroke: transparent; stroke-width: 10; pointer-events: stroke; }
+.edge .line { fill: none; stroke: var(--vscode-editor-foreground); stroke-opacity: 0.45; stroke-width: 1.2; pointer-events: none; }
+.edge:hover .line { stroke-opacity: 1; stroke-width: 2; }
+.edge.kind-edge .line { stroke: var(--vscode-charts-orange); stroke-opacity: 0.85; stroke-width: 1.6; }
+.edge.kind-read .line { stroke-dasharray: 3 3; stroke-opacity: 0.3; }
+.edge-label { font-size: 10px; font-family: var(--vscode-editor-font-family, monospace); opacity: 0.9; }
+.edge-label-bg { fill: var(--vscode-editor-background); fill-opacity: 0.85; pointer-events: none; }
+#arrow path { fill: var(--vscode-editor-foreground); fill-opacity: 0.6; }
+/* Dialect profile colours below use the theme's chart colours. */
+.box.color-red rect, .block.color-red rect { stroke: var(--vscode-charts-red); }
+.box.color-red .type, .block.color-red .block-type { fill: var(--vscode-charts-red); opacity: 1; }
+.box.color-orange rect, .block.color-orange rect { stroke: var(--vscode-charts-orange); }
+.box.color-orange .type, .block.color-orange .block-type { fill: var(--vscode-charts-orange); opacity: 1; }
+.box.color-yellow rect, .block.color-yellow rect { stroke: var(--vscode-charts-yellow); }
+.box.color-yellow .type, .block.color-yellow .block-type { fill: var(--vscode-charts-yellow); opacity: 1; }
+.box.color-green rect, .block.color-green rect { stroke: var(--vscode-charts-green); }
+.box.color-green .type, .block.color-green .block-type { fill: var(--vscode-charts-green); opacity: 1; }
+.box.color-blue rect, .block.color-blue rect { stroke: var(--vscode-charts-blue); }
+.box.color-blue .type, .block.color-blue .block-type { fill: var(--vscode-charts-blue); opacity: 1; }
+.box.color-purple rect, .block.color-purple rect { stroke: var(--vscode-charts-purple); }
+.box.color-purple .type, .block.color-purple .block-type { fill: var(--vscode-charts-purple); opacity: 1; }
+.box.shape-state rect { stroke-width: 1.6; }
+.connect { stroke: var(--vscode-focusBorder); stroke-width: 2; stroke-dasharray: 5 3; pointer-events: none; }
+.box { cursor: move; }

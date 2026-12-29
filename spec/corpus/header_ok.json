@@ -1,0 +1,1 @@
+{"header":{"major":0,"minor":4,"dialect":"directorlab.config"},"statements":[{"kind":"node","name":"intro","type":"node","to":"","line":3,"args":[{"key":"trigger","value":{"kind":"ident","text":"Start"}}],"pos":null,"body":"Commander: Squad, this is Command.\n\n-> Move out.\n","body_line":4,"children":[]}],"outputs":[],"params":[],"inputs":[],"outputPins":[],"diags":[]}

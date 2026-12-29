@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0019", "offset": 14, "length": 2, "message": "'gt' is a migration alias that is not enabled here; write '>'"}
+  ]
+}

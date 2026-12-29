@@ -1,0 +1,138 @@
+{
+  "id": "animantis",
+  "hide": [
+    "animantis",
+    "resources",
+    "pose_database",
+    "physics_asset",
+    "mirror_table",
+    "layer_graph",
+    "retargeter"
+  ],
+  "inline": [
+    "sequence",
+    "blendspace",
+    "aim_offset"
+  ],
+  "folded": [
+    "inputs"
+  ],
+  "generic": [
+    "inputs",
+    "graph",
+    "float",
+    "bool",
+    "vector",
+    "transition"
+  ],
+  "types": {
+    "state_machine": {
+      "layout": "machine",
+      "color": "purple"
+    },
+    "state": {
+      "shape": "state",
+      "color": "purple"
+    },
+    "sequence": {
+      "color": "blue"
+    },
+    "blendspace": {
+      "color": "blue"
+    },
+    "aim_offset": {
+      "color": "blue"
+    },
+    "motion_matching": {
+      "color": "blue"
+    },
+    "layered": {
+      "color": "green"
+    },
+    "layer": {
+      "color": "green"
+    },
+    "additive": {
+      "color": "green"
+    },
+    "slot": {
+      "color": "green"
+    },
+    "inertialize": {
+      "color": "green"
+    },
+    "cache": {
+      "color": "yellow"
+    },
+    "input_pose": {
+      "color": "yellow"
+    },
+    "two_bone_ik": {
+      "color": "orange"
+    },
+    "leg_ik": {
+      "color": "orange"
+    },
+    "foot_placement": {
+      "color": "orange"
+    },
+    "stride_warp": {
+      "color": "orange"
+    },
+    "copy_bone": {
+      "color": "orange"
+    },
+    "modify_bone": {
+      "color": "orange"
+    },
+    "look_at": {
+      "color": "orange"
+    },
+    "aim_weapon": {
+      "color": "orange"
+    },
+    "steady_bone": {
+      "color": "orange"
+    },
+    "control_rig": {
+      "color": "orange"
+    },
+    "retarget": {
+      "color": "red"
+    },
+    "blend2": {
+      "color": "green"
+    },
+    "mirror": {
+      "color": "green"
+    },
+    "additive_identity": {
+      "color": "green"
+    },
+    "copy_pose": {
+      "color": "red"
+    },
+    "orientation_warp": {
+      "color": "orange"
+    },
+    "rotate_root": {
+      "color": "orange"
+    },
+    "rigid_body": {
+      "color": "orange"
+    },
+    "hand_ik_retarget": {
+      "color": "orange"
+    },
+    "clip_player": {
+      "color": "blue"
+    },
+    "conduit": {
+      "shape": "state",
+      "color": "purple"
+    },
+    "blend_stack": {
+      "color": "blue"
+    }
+  }
+}

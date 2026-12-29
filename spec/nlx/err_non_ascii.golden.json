@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0001", "offset": 14, "length": 2, "message": "unexpected character 'с' (NLX names and operators are ASCII; other text goes in quotes)"}
+  ]
+}

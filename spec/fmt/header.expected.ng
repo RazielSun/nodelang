@@ -1,0 +1,4 @@
+thing = Type(foo: 1, bar = "x") #line:abc
+intro = Node() """
+  Keep body  spacing.  
+  """

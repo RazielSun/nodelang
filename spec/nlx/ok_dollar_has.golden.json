@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(and:bool (call has:bool 'Prefix':string) (>:bool $gold:number 0:number))",
+  "formatted": "has('Prefix') and $gold > 0",
+  "program": {
+  "version": 1,
+  "env_hash": "51eb90104768f8df",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [4, 8]},
+    {"op": "call", "a": 2, "b": 1, "span": [0, 13]},
+    {"op": "jump_if_false_keep", "a": 0, "b": 6, "span": [0, 27]},
+    {"op": "load_slot", "a": 0, "b": 0, "span": [18, 5]},
+    {"op": "push_const", "a": 0, "b": 1, "span": [26, 1]},
+    {"op": "gt", "a": 0, "b": 0, "span": [18, 9]}
+  ],
+  "constants": ["str#0", "0"],
+  "strings": ["Prefix"]
+},
+  "evals": [
+    {"slots": "$gold=1", "status": "ok", "value": "true"}
+  ]
+}

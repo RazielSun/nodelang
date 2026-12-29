@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(>:bool (call fact:number 'Key':string Other:ref) 1:number)",
+  "formatted": "fact('Key', Other) > 1",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [5, 5]},
+    {"op": "load_slot", "a": 10, "b": 0, "span": [12, 5]},
+    {"op": "call", "a": 6, "b": 2, "span": [0, 18]},
+    {"op": "push_const", "a": 0, "b": 1, "span": [21, 1]},
+    {"op": "gt", "a": 0, "b": 0, "span": [0, 22]}
+  ],
+  "constants": ["str#0", "1"],
+  "strings": ["Key"]
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "true"}
+  ]
+}

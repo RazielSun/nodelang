@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(and:bool (in:bool (call time_since:number 'combat.ended':string) (range 3:number 10:number)) (not:bool $player_in_combat:bool))",
+  "formatted": "time_since('combat.ended') in 3..10 and not $player_in_combat",
+  "program": {
+  "version": 1,
+  "env_hash": "51eb90104768f8df",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [11, 14]},
+    {"op": "call", "a": 3, "b": 1, "span": [0, 26]},
+    {"op": "in_range", "a": 2, "b": 1, "span": [0, 35]},
+    {"op": "jump_if_false_keep", "a": 0, "b": 6, "span": [0, 61]},
+    {"op": "load_slot", "a": 2, "b": 0, "span": [44, 17]},
+    {"op": "not", "a": 0, "b": 0, "span": [40, 21]}
+  ],
+  "constants": ["str#0", "3", "10"],
+  "strings": ["combat.ended"]
+},
+  "evals": [
+    {"slots": "$player_in_combat=false", "status": "ok", "value": "true"}
+  ]
+}

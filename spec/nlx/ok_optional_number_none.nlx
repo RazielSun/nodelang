@@ -1,0 +1,4 @@
+#env env_core.json
+#slots MaybeNum=none
+#slots MaybeNum=2
+MaybeNum != none

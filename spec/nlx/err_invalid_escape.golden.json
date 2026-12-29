@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0003", "offset": 11, "length": 2, "message": "invalid escape '\\q' (allowed: \\\\ \\' \\n \\r \\t)"}
+  ]
+}

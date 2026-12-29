@@ -1,0 +1,2 @@
+#env env_dl.json
+near(Speaker, 'Enemy', 1500) > 0

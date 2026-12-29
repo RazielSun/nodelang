@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool (call fact:number 'Key':string Speaker:ref) 3:number)",
+  "formatted": "fact('Key', Speaker) == 3",
+  "program": {
+  "version": 1,
+  "env_hash": "51eb90104768f8df",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [5, 5]},
+    {"op": "load_slot", "a": 4, "b": 0, "span": [12, 7]},
+    {"op": "call", "a": 0, "b": 2, "span": [0, 20]},
+    {"op": "push_const", "a": 0, "b": 1, "span": [24, 1]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 25]}
+  ],
+  "constants": ["str#0", "3"],
+  "strings": ["Key"]
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "true"}
+  ]
+}

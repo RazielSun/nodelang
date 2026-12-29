@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(not:bool Falling:bool)",
+  "formatted": "not Falling",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "load_slot", "a": 0, "b": 0, "span": [4, 7]},
+    {"op": "not", "a": 0, "b": 0, "span": [0, 11]}
+  ],
+  "constants": [],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Falling=false", "status": "ok", "value": "true"},
+    {"slots": "Falling=true", "status": "ok", "value": "false"}
+  ]
+}

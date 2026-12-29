@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool (/:number Speed:number 2:number) 1.5:number)",
+  "formatted": "Speed / 2 == 1.5",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 5, "b": 0, "span": [0, 5]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [8, 1]},
+    {"op": "div", "a": 0, "b": 0, "span": [0, 9]},
+    {"op": "push_const", "a": 0, "b": 1, "span": [13, 3]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 16]}
+  ],
+  "constants": ["2", "1.5"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Speed=3", "status": "ok", "value": "true"}
+  ]
+}

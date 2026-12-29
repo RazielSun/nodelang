@@ -1,0 +1,2 @@
+#env env_plain.json
+VerticalSpeed gt 100

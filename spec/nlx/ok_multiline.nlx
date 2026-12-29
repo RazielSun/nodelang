@@ -1,0 +1,4 @@
+#env env_core.json
+#slots Falling=true ShouldMove=true
+Falling
+  and ShouldMove

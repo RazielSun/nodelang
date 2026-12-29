@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(call fact:bool 'Other':string Other:ref)",
+  "formatted": "fact('Other', Other)",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [5, 7]},
+    {"op": "load_slot", "a": 10, "b": 0, "span": [14, 5]},
+    {"op": "call", "a": 7, "b": 2, "span": [0, 20]}
+  ],
+  "constants": ["str#0"],
+  "strings": ["Other"]
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "true"}
+  ]
+}

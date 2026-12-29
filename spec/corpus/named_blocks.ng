@@ -1,0 +1,11 @@
+#! nodelang 0.5
+# G4: a named node may omit () when a block or a body follows
+Locals = section {
+  speed = Var(type: Float)
+}
+Intro = line """
+  Speaker: Hello.
+"""
+withargs = section(order: 1) {
+  inner = Var()
+}

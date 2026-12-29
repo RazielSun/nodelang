@@ -1,0 +1,16 @@
+#! nodelang 0.5
+## The entry state.
+## Two lines of doc.
+Idle = state()
+# a plain comment is not doc
+Walk = state()
+
+## detached by the blank line below
+
+Run = state()
+graph = machine {
+  ## doc inside a block
+  Jump = state()
+  ## doc before a closing brace attaches to nothing
+}
+Idle -> Walk(when: Speed > 0)   ## a trailing ## is a plain comment

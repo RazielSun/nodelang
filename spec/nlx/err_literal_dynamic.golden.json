@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0011", "offset": 0, "length": 18, "message": "parameter 1 of 'fact' requires a string literal, not a dynamic expression"}
+  ]
+}

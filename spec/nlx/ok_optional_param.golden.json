@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(call opt_in:bool MaybeNum:number?)",
+  "formatted": "opt_in(MaybeNum)",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "load_slot", "a": 11, "b": 0, "span": [7, 8]},
+    {"op": "call", "a": 12, "b": 1, "span": [0, 16]}
+  ],
+  "constants": [],
+  "strings": []
+},
+  "evals": [
+    {"slots": "MaybeNum=none", "status": "ok", "value": "true"}
+  ]
+}

@@ -1,0 +1,222 @@
+{
+ "schema": 1,
+ "dollar_names": false,
+ "word_compare_aliases": true,
+ "enums": [
+  {
+   "name": "Intent",
+   "values": [
+    "Idle",
+    "Engage",
+    "Approach",
+    "Flee"
+   ]
+  },
+  {
+   "name": "Mood",
+   "values": [
+    "Calm",
+    "Angry"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "name": "Falling",
+   "type": "bool"
+  },
+  {
+   "name": "ShouldMove",
+   "type": "bool"
+  },
+  {
+   "name": "Flag2",
+   "type": "bool"
+  },
+  {
+   "name": "VerticalSpeed",
+   "type": "number"
+  },
+  {
+   "name": "time_remaining",
+   "type": "number"
+  },
+  {
+   "name": "Speed",
+   "type": "number"
+  },
+  {
+   "name": "Intent",
+   "type": "enum:Intent"
+  },
+  {
+   "name": "Name",
+   "type": "name"
+  },
+  {
+   "name": "Label",
+   "type": "string"
+  },
+  {
+   "name": "Target",
+   "type": "ref?"
+  },
+  {
+   "name": "Other",
+   "type": "ref"
+  },
+  {
+   "name": "MaybeNum",
+   "type": "number?"
+  },
+  {
+   "name": "Idle",
+   "type": "bool"
+  },
+  {
+   "name": "Temper",
+   "type": "enum:Mood"
+  }
+ ],
+ "functions": [
+  {
+   "id": 0,
+   "name": "abs",
+   "params": [
+    "number"
+   ],
+   "result": "number",
+   "fake": "abs"
+  },
+  {
+   "id": 1,
+   "name": "add2",
+   "params": [
+    "number",
+    "number"
+   ],
+   "result": "number",
+   "fake": "sum"
+  },
+  {
+   "id": 2,
+   "name": "pick",
+   "params": [
+    {
+     "type": "string",
+     "literal": true,
+     "required": "A"
+    }
+   ],
+   "result": "number",
+   "fake": "const:7"
+  },
+  {
+   "id": 3,
+   "name": "pick",
+   "params": [
+    {
+     "type": "string",
+     "literal": true,
+     "required": "B"
+    }
+   ],
+   "result": "bool",
+   "fake": "const:true"
+  },
+  {
+   "id": 4,
+   "name": "dup",
+   "params": [
+    "number"
+   ],
+   "result": "number",
+   "fake": "const:1"
+  },
+  {
+   "id": 5,
+   "name": "dup",
+   "params": [
+    "number"
+   ],
+   "result": "number",
+   "fake": "const:2"
+  },
+  {
+   "id": 6,
+   "name": "fact",
+   "params": [
+    {
+     "type": "string",
+     "literal": true,
+     "required": "Key"
+    },
+    "ref"
+   ],
+   "result": "number",
+   "fake": "const:2"
+  },
+  {
+   "id": 7,
+   "name": "fact",
+   "params": [
+    {
+     "type": "string",
+     "literal": true
+    },
+    "ref"
+   ],
+   "result": "bool",
+   "fake": "const:true"
+  },
+  {
+   "id": 8,
+   "name": "only",
+   "params": [
+    {
+     "type": "string",
+     "literal": true,
+     "required": "A"
+    }
+   ],
+   "result": "bool",
+   "fake": "const:true"
+  },
+  {
+   "id": 9,
+   "name": "only",
+   "params": [
+    {
+     "type": "string",
+     "literal": true,
+     "required": "B"
+    }
+   ],
+   "result": "bool",
+   "fake": "const:false"
+  },
+  {
+   "id": 10,
+   "name": "opt",
+   "params": [],
+   "result": "number?",
+   "fake": "const:none"
+  },
+  {
+   "id": 11,
+   "name": "boom",
+   "params": [],
+   "result": "bool",
+   "fake": "fail"
+  },
+  {
+   "id": 12,
+   "name": "opt_in",
+   "params": [
+    "number?"
+   ],
+   "result": "bool",
+   "fake": "const:true"
+  }
+ ]
+}

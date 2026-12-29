@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool (-:number (-:number 10:number 3:number) 2:number) 5:number)",
+  "formatted": "10 - 3 - 2 == 5",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [0, 10]},
+    {"op": "push_const", "a": 0, "b": 1, "span": [14, 1]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 15]}
+  ],
+  "constants": ["5", "5"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "true"}
+  ]
+}

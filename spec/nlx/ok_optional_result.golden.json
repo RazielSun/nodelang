@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool (call opt:number?) none:none)",
+  "formatted": "opt() == none",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "call", "a": 10, "b": 0, "span": [0, 5]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [9, 4]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 13]}
+  ],
+  "constants": ["none"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "true"}
+  ]
+}

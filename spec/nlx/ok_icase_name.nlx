@@ -1,0 +1,4 @@
+#env env_icase.json
+#slots speed=2 Falling=true
+#slots speed=0.5 Falling=true
+Speed > 1 and falling

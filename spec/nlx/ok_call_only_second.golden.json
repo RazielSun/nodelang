@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(call only:bool 'B':string)",
+  "formatted": "only('B')",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [5, 3]},
+    {"op": "call", "a": 9, "b": 1, "span": [0, 9]}
+  ],
+  "constants": ["str#0"],
+  "strings": ["B"]
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "false"}
+  ]
+}

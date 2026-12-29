@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(and:bool true:bool (not:bool false:bool))",
+  "formatted": "true and not false",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [0, 4]},
+    {"op": "jump_if_false_keep", "a": 0, "b": 4, "span": [0, 18]},
+    {"op": "push_const", "a": 0, "b": 1, "span": [13, 5]},
+    {"op": "not", "a": 0, "b": 0, "span": [9, 9]}
+  ],
+  "constants": ["true", "false"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "true"}
+  ]
+}

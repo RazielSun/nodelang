@@ -1,0 +1,3 @@
+#! nodelang 0.4 animantis 2
+# the dialect version (4th field) is the dialect's own, separate from the grammar version
+x = node()

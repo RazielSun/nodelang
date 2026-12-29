@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "dollar_names": false,
+ "word_compare_aliases": true,
+ "case_insensitive_names": true,
+ "enums": [
+  {
+   "name": "Mode",
+   "values": [
+    "Idle",
+    "Running"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "name": "speed",
+   "type": "number"
+  },
+  {
+   "name": "Falling",
+   "type": "bool"
+  },
+  {
+   "name": "State",
+   "type": "enum:Mode"
+  }
+ ],
+ "functions": [
+  {
+   "id": 0,
+   "name": "Dist",
+   "params": [
+    "number"
+   ],
+   "result": "number",
+   "fake": "abs"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# bodies use """ fences
+x = T(a: 1)
+y = T() """
+  keep=as is
+  """

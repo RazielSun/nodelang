@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool $mood:enum<Mood> Angry:enum<Mood>)",
+  "formatted": "$mood == Angry",
+  "program": {
+  "version": 1,
+  "env_hash": "51eb90104768f8df",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 3, "b": 0, "span": [0, 5]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [9, 5]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 14]}
+  ],
+  "constants": ["enum#1"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "$mood=Angry", "status": "ok", "value": "true"}
+  ]
+}

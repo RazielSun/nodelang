@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(<=:bool VerticalSpeed:number 100:number)",
+  "formatted": "VerticalSpeed <= 100",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 3, "b": 0, "span": [0, 13]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [17, 3]},
+    {"op": "le", "a": 0, "b": 0, "span": [0, 20]}
+  ],
+  "constants": ["100"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "VerticalSpeed=100", "status": "ok", "value": "true"}
+  ]
+}

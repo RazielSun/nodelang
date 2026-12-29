@@ -1,0 +1,12 @@
+#! nodelang 0.5 animantis
+# G1: an unquoted value that is more than one token is an Expr; one token keeps its 0.4 kind
+Locomotion -> Jump(when: Falling and VerticalSpeed > 100, blend: 0.1)
+Jump -> Land(when: not Falling, blend: 0.1)
+Land -> Idle(when: Falling)
+Idle -> Run(when: Speed >= 150 and (Gait == Run or Sprint), blend: 0.2)
+Run -> Walk(when: Speed in [0, 150], blend: 0.2)
+Walk -> Idle(when: $speed < 5)
+quoted = T(when: "Falling and Speed > 100")
+multi = T(when: (Falling
+    and Speed > 100), blend: 0.3)
+say = T(when: $speaker == 'Bob, the second' and $mood != 'a)b')

@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0008", "offset": 14, "length": 6, "message": "unknown name 'Fallng' (did you mean 'Falling'?)"}
+  ]
+}

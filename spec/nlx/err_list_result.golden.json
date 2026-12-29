@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0027", "offset": 0, "length": 21, "message": "a list result cannot be compiled to a single value"}
+  ]
+}

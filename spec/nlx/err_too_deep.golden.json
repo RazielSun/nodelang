@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0025", "offset": 129, "length": 1, "message": "expression is nested too deeply"}
+  ]
+}

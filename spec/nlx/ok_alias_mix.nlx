@@ -1,0 +1,3 @@
+#env env_core.json
+#slots Falling=true VerticalSpeed=150
+Falling and VerticalSpeed gt 100

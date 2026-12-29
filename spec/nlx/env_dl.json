@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "dollar_names": true,
+ "word_compare_aliases": false,
+ "enums": [
+  {
+   "name": "Mood",
+   "values": [
+    "Calm",
+    "Angry"
+   ]
+  },
+  {
+   "name": "Intent",
+   "values": [
+    "Idle",
+    "Engage",
+    "Approach",
+    "Flee"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "name": "$gold",
+   "type": "number"
+  },
+  {
+   "name": "$north_ordered",
+   "type": "bool"
+  },
+  {
+   "name": "$player_in_combat",
+   "type": "bool"
+  },
+  {
+   "name": "$mood",
+   "type": "enum:Mood"
+  },
+  {
+   "name": "Speaker",
+   "type": "ref"
+  },
+  {
+   "name": "Enemy",
+   "type": "ref"
+  },
+  {
+   "name": "$last_target",
+   "type": "ref?"
+  },
+  {
+   "name": "Intent",
+   "type": "enum:Intent"
+  }
+ ],
+ "functions": [
+  {
+   "id": 0,
+   "name": "fact",
+   "params": [
+    {
+     "type": "string",
+     "literal": true,
+     "required": "Key"
+    },
+    "ref"
+   ],
+   "result": "number",
+   "fake": "const:3"
+  },
+  {
+   "id": 1,
+   "name": "fact",
+   "params": [
+    {
+     "type": "string",
+     "literal": true
+    },
+    "ref"
+   ],
+   "result": "bool",
+   "fake": "const:true"
+  },
+  {
+   "id": 2,
+   "name": "has",
+   "params": [
+    "string"
+   ],
+   "result": "bool",
+   "fake": "const:true"
+  },
+  {
+   "id": 3,
+   "name": "time_since",
+   "params": [
+    "string"
+   ],
+   "result": "number",
+   "fake": "const:5"
+  },
+  {
+   "id": 4,
+   "name": "time_since_opt",
+   "params": [
+    "string"
+   ],
+   "result": "number?",
+   "fake": "const:none"
+  },
+  {
+   "id": 5,
+   "name": "near",
+   "params": [
+    "ref",
+    "string",
+    "number"
+   ],
+   "result": "number",
+   "fake": "const:2"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"code":"NL0001","severity":"error","file":"<file>","line":1,"col":1,"length":27,"message":"malformed header: the dialect version must be a whole number from 1, e.g. '#! nodelang 0.4 animantis 1'"}

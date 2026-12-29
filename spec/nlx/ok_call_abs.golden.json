@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(>:bool (call abs:number Speed:number) 2:number)",
+  "formatted": "abs(Speed) > 2",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 5, "b": 0, "span": [4, 5]},
+    {"op": "call", "a": 0, "b": 1, "span": [0, 10]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [13, 1]},
+    {"op": "gt", "a": 0, "b": 0, "span": [0, 14]}
+  ],
+  "constants": ["2"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Speed=-3", "status": "ok", "value": "true"}
+  ]
+}

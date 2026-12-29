@@ -1,0 +1,4 @@
+#env env_core.json
+#slots Intent=Engage
+#slots Intent=Idle
+Intent == Engage

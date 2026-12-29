@@ -1,0 +1,17 @@
+{
+  "scopeName": "source.nlx.injection",
+  "injectionSelector": "L:source.nodelang, L:source.directorlab",
+  "patterns": [
+    { "name": "meta.embedded.nlx", "begin": "(\\b(?:when|valid|if|hold|criteria)\\s*:\\s*)(?=\\()", "end": "(?<=\\))",
+      "beginCaptures": { "1": { "name": "variable.parameter.nlx" } },
+      "patterns": [
+        { "name": "variable.other.fact.nlx", "match": "\\$[A-Za-z_][A-Za-z0-9_]*" },
+        { "name": "keyword.operator.logical.nlx", "match": "\\b(?:and|or|not)\\b|&&|\\|\\||!(?!=)" },
+        { "name": "keyword.operator.comparison.nlx", "match": "==|!=|<=|>=|<|>" },
+        { "name": "support.function.nlx", "match": "\\b[A-Za-z_][A-Za-z0-9_]*(?=\\()" },
+        { "name": "constant.numeric.nlx", "match": "\\b\\d+(?:\\.\\d+)?\\b" },
+        { "name": "constant.language.boolean.nlx", "match": "\\b(?:true|false)\\b" },
+        { "name": "string.quoted.double.nlx", "match": "\"(?:[^\"\\\\]|\\\\.)*\"" }
+      ] }
+  ]
+}

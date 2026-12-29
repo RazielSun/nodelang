@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0005", "offset": 0, "length": 5, "message": "unexpected '(' after a $ name; expected a function name"}
+  ]
+}

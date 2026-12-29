@@ -1,0 +1,10 @@
+# Text-defined PCG graph (NodeLang). Compiled in C++ into a transient UPCGGraph — no .uasset.
+# grid of points -> random density -> keep half -> jitter -> cubes
+
+grid   = CreatePointsGrid(GridExtents: "(X=2000,Y=2000,Z=0)", CellSize: "(X=200,Y=200,Z=100)")
+noise  = AttributeNoise(grid, OutputTarget: "$Density", NoiseMin: 0, NoiseMax: 1, Seed: 42)
+keep   = DensityFilter(noise, LowerBound: 0.5, UpperBound: 1)
+jitter = TransformPoints(keep, OffsetMin: "(X=-60,Y=-60,Z=0)", OffsetMax: "(X=60,Y=60,Z=0)", AbsoluteRotation: true)
+cubes  = StaticMeshSpawner(jitter,
+           MeshSelectorParameters.MeshEntries: "((Weight=1,Descriptor=(StaticMesh=\"/Engine/BasicShapes/Cube.Cube\")))")
+output cubes

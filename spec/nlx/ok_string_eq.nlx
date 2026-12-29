@@ -1,0 +1,3 @@
+#env env_core.json
+#slots Label=#0
+Label == 'hello'

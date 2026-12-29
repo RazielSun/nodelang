@@ -1,0 +1,3 @@
+#env env_core.json
+#slots Speed=-2
+Speed in -5..-1

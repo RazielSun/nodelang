@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(and:bool (==:bool 150:number 150:number) (==:bool (+:number 0.25:number 0.25:number) 0.5:number))",
+  "formatted": "150 == 150 and 0.25 + 0.25 == 0.5",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "push_const", "a": 0, "b": 0, "span": [0, 5]},
+    {"op": "push_const", "a": 0, "b": 1, "span": [9, 3]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 12]},
+    {"op": "jump_if_false_keep", "a": 0, "b": 7, "span": [0, 35]},
+    {"op": "push_const", "a": 0, "b": 2, "span": [17, 11]},
+    {"op": "push_const", "a": 0, "b": 3, "span": [32, 3]},
+    {"op": "eq", "a": 0, "b": 0, "span": [17, 18]}
+  ],
+  "constants": ["150", "150", "0.5", "0.5"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "true"}
+  ]
+}

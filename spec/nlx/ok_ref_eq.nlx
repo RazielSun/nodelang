@@ -1,0 +1,4 @@
+#env env_core.json
+#slots Target=#1 Other=#1
+#slots Target=#1 Other=#2
+Target == Other

@@ -1,0 +1,3 @@
+#env env_core.json
+#slots VerticalSpeed=100
+VerticalSpeed ge 100

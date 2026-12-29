@@ -1,0 +1,2 @@
+a = File(path: "assets/tree.bgeo)
+b = Mountain(a)

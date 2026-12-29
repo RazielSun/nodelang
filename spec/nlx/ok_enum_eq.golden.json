@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(==:bool Intent:enum<Intent> Engage:enum<Intent>)",
+  "formatted": "Intent == Engage",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 6, "b": 0, "span": [0, 6]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [10, 6]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 16]}
+  ],
+  "constants": ["enum#1"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Intent=Engage", "status": "ok", "value": "true"},
+    {"slots": "Intent=Idle", "status": "ok", "value": "false"}
+  ]
+}

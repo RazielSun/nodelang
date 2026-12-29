@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(or:bool Falling:bool (and:bool ShouldMove:bool Flag2:bool))",
+  "formatted": "Falling or ShouldMove and Flag2",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "load_slot", "a": 0, "b": 0, "span": [0, 7]},
+    {"op": "jump_if_true_keep", "a": 0, "b": 5, "span": [0, 31]},
+    {"op": "load_slot", "a": 1, "b": 0, "span": [11, 10]},
+    {"op": "jump_if_false_keep", "a": 0, "b": 5, "span": [11, 20]},
+    {"op": "load_slot", "a": 2, "b": 0, "span": [26, 5]}
+  ],
+  "constants": [],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Falling=true", "status": "ok", "value": "true"},
+    {"slots": "ShouldMove=true Flag2=false", "status": "ok", "value": "false"}
+  ]
+}

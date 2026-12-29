@@ -1,0 +1,14 @@
+{
+  "name": "animantis-vscode",
+  "displayName": "AniMantis (NodeLang dialect)",
+  "description": "How AniMantis .ng graphs read in the NodeLang graph view: state machines laid out on their own, clips drawn inside their states, resources out of the way. Data only; needs the NodeLang extension.",
+  "version": "0.2.0",
+  "publisher": "local",
+  "private": true,
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Visualization"],
+  "extensionDependencies": ["razielsun.nodelang-vscode"],
+  "contributes": {
+    "nodelangDialects": [{ "id": "animantis", "profile": "./animantis.profile.json", "schema": "./animantis.schema.json" }]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(<:bool time_remaining:number 0.15:number)",
+  "formatted": "time_remaining < 0.15",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 4, "b": 0, "span": [0, 14]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [18, 4]},
+    {"op": "lt", "a": 0, "b": 0, "span": [0, 22]}
+  ],
+  "constants": ["0.15"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "time_remaining=0.1", "status": "ok", "value": "true"}
+  ]
+}

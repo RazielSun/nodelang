@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0023", "offset": 0, "length": 0, "message": "empty expression"}
+  ]
+}

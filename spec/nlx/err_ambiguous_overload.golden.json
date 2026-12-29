@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0013", "offset": 0, "length": 6, "message": "call to 'dup' is ambiguous between function ids 4, 5"}
+  ]
+}

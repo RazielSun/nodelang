@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0005", "offset": 11, "length": 0, "message": "unexpected end of expression; expected an expression"}
+  ]
+}

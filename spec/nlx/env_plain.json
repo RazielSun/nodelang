@@ -1,0 +1,17 @@
+{
+ "schema": 1,
+ "dollar_names": false,
+ "word_compare_aliases": false,
+ "enums": [],
+ "names": [
+  {
+   "name": "VerticalSpeed",
+   "type": "number"
+  },
+  {
+   "name": "Falling",
+   "type": "bool"
+  }
+ ],
+ "functions": []
+}

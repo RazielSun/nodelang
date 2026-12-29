@@ -1,0 +1,4 @@
+#env env_core.json
+#slots Falling=true
+#slots ShouldMove=true Flag2=false
+Falling or ShouldMove and Flag2

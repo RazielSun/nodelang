@@ -1,0 +1,22 @@
+# 0.4: verbatim bodies — a domain sub-language (here: a screenplay) inside a NodeLang statement
+briefing = node(trigger: Strategy.Start, priority: 100, once: true)  """
+Commander [emotion=calm]: Squad, this is Command. "Eyes" on the valley. #line:ekxaae
+-> Send the squad north. #line:qdrs77
+    <<jump briefing_supplies>>
+# not a NodeLang comment: bodies are verbatim
+"""
+
+briefing_supplies = node() """
+    Commander: Supplies are on the way. Then we move. #line:o3v188
+    """
+group(kind: test) {
+  inner = node(when: "$gold >= 100") """
+    Indented fence: two spaces stripped
+      four kept as two
+  """
+  empty = node() """
+  """
+}
+a -> b (when: x) """
+edge body
+"""

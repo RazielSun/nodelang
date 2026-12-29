@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(or:bool (==:bool State:enum<Mode> running:enum<Mode>) (in:bool STATE:enum<Mode> (list:list<enum<Mode>> IDLE:enum<Mode>)))",
+  "formatted": "State == running or STATE in [IDLE]",
+  "program": {
+  "version": 1,
+  "env_hash": "b299b38d83541328",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 2, "b": 0, "span": [0, 5]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [9, 7]},
+    {"op": "eq", "a": 0, "b": 0, "span": [0, 16]},
+    {"op": "jump_if_true_keep", "a": 0, "b": 6, "span": [0, 35]},
+    {"op": "load_slot", "a": 2, "b": 0, "span": [20, 5]},
+    {"op": "in_list", "a": 1, "b": 1, "span": [20, 15]}
+  ],
+  "constants": ["enum#1", "enum#0"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "State=Running", "status": "ok", "value": "true"},
+    {"slots": "State=Idle", "status": "ok", "value": "true"}
+  ]
+}

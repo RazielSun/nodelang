@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0008", "offset": 0, "length": 5, "message": "unknown name 'speed' (did you mean 'Speed'?)"}
+  ]
+}

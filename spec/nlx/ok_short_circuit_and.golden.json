@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(and:bool Falling:bool (call boom:bool))",
+  "formatted": "Falling and boom()",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "load_slot", "a": 0, "b": 0, "span": [0, 7]},
+    {"op": "jump_if_false_keep", "a": 0, "b": 3, "span": [0, 18]},
+    {"op": "call", "a": 11, "b": 0, "span": [12, 6]}
+  ],
+  "constants": [],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Falling=false", "status": "ok", "value": "false"},
+    {"slots": "Falling=true", "status": "call_failed", "error_span": [12, 6]}
+  ]
+}

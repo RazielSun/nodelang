@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0030", "offset": 0, "length": 13, "message": "'none' can only be compared with a value declared optional"}
+  ]
+}

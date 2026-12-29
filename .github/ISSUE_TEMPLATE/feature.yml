@@ -1,0 +1,21 @@
+name: Change or feature
+description: A change to the library, the tool or the extension. Language changes need an issue before a pull request.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What you are trying to do, and why it is hard today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+      description: For a grammar or NLX change, an example of the text before and after.
+  - type: checkboxes
+    id: language
+    attributes:
+      label: Scope
+      options:
+        - label: This changes the grammar or NLX (other implementations follow spec/)

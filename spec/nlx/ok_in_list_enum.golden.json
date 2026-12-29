@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(in:bool Intent:enum<Intent> (list:list<enum<Intent>> Engage:enum<Intent> Approach:enum<Intent>))",
+  "formatted": "Intent in [Engage, Approach]",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "load_slot", "a": 6, "b": 0, "span": [0, 6]},
+    {"op": "in_list", "a": 2, "b": 0, "span": [0, 28]}
+  ],
+  "constants": ["enum#1", "enum#2"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "Intent=Approach", "status": "ok", "value": "true"},
+    {"slots": "Intent=Idle", "status": "ok", "value": "false"}
+  ]
+}

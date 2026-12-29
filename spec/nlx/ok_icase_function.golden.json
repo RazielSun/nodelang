@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(>:bool (call dist:number SPEED:number) 2:number)",
+  "formatted": "dist(SPEED) > 2",
+  "program": {
+  "version": 1,
+  "env_hash": "b299b38d83541328",
+  "result": "bool",
+  "max_stack": 2,
+  "ops": [
+    {"op": "load_slot", "a": 0, "b": 0, "span": [5, 5]},
+    {"op": "call", "a": 0, "b": 1, "span": [0, 11]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [15, 1]},
+    {"op": "gt", "a": 0, "b": 0, "span": [0, 16]}
+  ],
+  "constants": ["2"],
+  "strings": []
+},
+  "evals": [
+    {"slots": "speed=-3", "status": "ok", "value": "true"}
+  ]
+}

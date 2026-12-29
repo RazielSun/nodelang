@@ -1,0 +1,4 @@
+a = Box(size: 1
+b = Mountain(a, height: 2)
+c = Scatter(b, count: 3
+output c

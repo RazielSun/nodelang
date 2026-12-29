@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(in:bool Name:name (list:list<name> 'A':name 'B':name))",
+  "formatted": "Name in ['A', 'B']",
+  "program": {
+  "version": 1,
+  "env_hash": "05097eed34deb5b7",
+  "result": "bool",
+  "max_stack": 1,
+  "ops": [
+    {"op": "load_slot", "a": 7, "b": 0, "span": [0, 4]},
+    {"op": "in_list", "a": 2, "b": 0, "span": [0, 18]}
+  ],
+  "constants": ["name#0", "name#1"],
+  "strings": ["A", "B"]
+},
+  "evals": [
+    {"slots": "Name=#0", "status": "ok", "value": "true"}
+  ]
+}

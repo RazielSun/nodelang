@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0021", "offset": 0, "length": 5, "message": "number '1e999' is not finite"}
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "name": "nodelang-vscode",
+  "displayName": "NodeLang",
+  "description": "NodeLang highlighting, diagnostics, formatting and a node graph view from the native nodelang CLI. Dialect extensions plug their checks in through its API.",
+  "version": "0.8.0",
+  "license": "MIT",
+  "publisher": "razielsun",
+  "author": "Aleksandr Kardakov",
+  "icon": "images/icon.png",
+  "preview": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RazielSun/nodelang.git",
+    "directory": "editors/vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/RazielSun/nodelang/issues"
+  },
+  "homepage": "https://github.com/RazielSun/nodelang/tree/main/editors/vscode#readme",
+  "engines": {
+    "vscode": "^1.80.0",
+    "node": ">=18"
+  },
+  "categories": [
+    "Programming Languages",
+    "Formatters"
+  ],
+  "keywords": [
+    "nodelang",
+    "node graph",
+    "graph view",
+    "visual scripting",
+    "dialogue",
+    "state machine",
+    "quest"
+  ],
+  "main": "./out/src/extension.js",
+  "activationEvents": [
+    "onLanguage:nodelang",
+    "onCommand:nodelang.showGraph"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "In Restricted Mode the extension highlights and checks files with the nodelang tool packaged with it or set in your user settings, never with one from the workspace, and dialect extensions run no tools.",
+      "restrictedConfigurations": [
+        "nodelang.cliPath"
+      ]
+    },
+    "virtualWorkspaces": {
+      "supported": false,
+      "description": "The checks run the nodelang tool on files on disk."
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "test": "npm run clean && tsc -p . && node --test out/test/*.test.js",
+    "clean": "node -e \"require('fs').rmSync('out', { recursive: true, force: true })\""
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "@types/vscode": "1.80.0",
+    "@vscode/test-electron": "3.1.0",
+    "@vscode/vsce": "4.1.1",
+    "typescript": "5.5.4",
+    "vscode-oniguruma": "2.0.1",
+    "vscode-textmate": "9.4.0"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "nodelang",
+        "aliases": [
+          "NodeLang"
+        ],
+        "extensions": [
+          ".ng"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "nodelang",
+        "scopeName": "source.nodelang",
+        "path": "./syntaxes/nodelang.tmLanguage.json"
+      },
+      {
+        "scopeName": "source.nlx.injection",
+        "path": "./syntaxes/nlx.injection.tmLanguage.json",
+        "injectTo": [
+          "source.nodelang",
+          "source.directorlab"
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "command": "nodelang.recheck",
+        "title": "NodeLang: Re-run Checks"
+      },
+      {
+        "command": "nodelang.showGraph",
+        "title": "NodeLang: Show Graph",
+        "icon": "$(type-hierarchy)"
+      }
+    ],
+    "configuration": {
+      "title": "NodeLang",
+      "properties": {
+        "nodelang.cliPath": {
+          "type": "string",
+          "default": "",
+          "description": "The nodelang command-line tool. Empty: ${workspaceFolder}/Saved/NodeLang/bin/nodelang(.exe) (an Unreal project with the UnrealNodeLang plugin), else the copy packaged in the extension. In Restricted Mode only a user setting outside the workspace, or the packaged copy, is used."
+        }
+      }
+    },
+    "menus": {
+      "editor/title": [
+        {
+          "command": "nodelang.showGraph",
+          "when": "editorLangId == nodelang || editorLangId == directorlab",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "dependencies": {
+    "elkjs": "0.12.2"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {"code": "NLX0016", "offset": 4, "length": 5, "message": "expected bool but found number"}
+  ]
+}

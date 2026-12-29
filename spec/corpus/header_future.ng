@@ -1,0 +1,3 @@
+#! nodelang 0.9 directorlab
+x = node()
+y = node(k: 1)

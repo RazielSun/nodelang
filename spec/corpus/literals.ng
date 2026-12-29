@@ -1,0 +1,8 @@
+#! nodelang 0.5
+# G5: tuples, lists, maps and unquoted asset paths in value position
+mesh = Spawn(at: (100, 75, 60), rot: (0, -90, 0), path: /Game/Characters/Mannequins/Meshes/SKM_Manny_Simple)
+bark = Rule(roles: [Speaker, Downed], weights: [1, 2.5,])
+ik = Layer(vars: {ShouldDoIKTrace: Grounded, Speed: 2, "Label": "Left hand"})
+nested = Track(points: [(0, 0, 1), (1, 0, 0)], tags: {first: [a, b], second: {deep: 1}})
+full = Asset(path: /Game/Anims/MM_Idle.MM_Idle)
+empty = T(list: [], map: {})

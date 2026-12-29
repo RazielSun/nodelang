@@ -1,0 +1,9 @@
+# Hand-written: the long quoted values, escapes and dotted argument names a tool export produces.
+param Spacing: "Double" = 450
+param KeepEdges: "Bool" = false
+input Area: "Surface"
+output Placed: "Points"
+
+grid1 = PointGrid(input.Area, Spacing: 450, Extents: "(X=40,Y=40,Z=120)", bCentered: true, Seed: -7340021)
+jitter1 = Jitter(grid1, OffsetMin: "(X=-60,Y=-60,Z=0)", OffsetMax: "(X=60,Y=60,Z=0)", RotationMax: "(Pitch=0,Yaw=180,Roll=0)", Seed: 118)
+lamps1 = Spawner(jitter1, Entries.Items: "((Asset=\"/Game/Props/Lamp_A.Lamp_A\",Class=\"/Script/Demo.Class'/Script/Demo.LampActor'\",Settings=(bCastShadow=True,Tags=(\"street\",\"night\"))),(Asset=\"/Game/Props/Lamp_B.Lamp_B\",Weight=3))", bAlign: false, Seed: 0)

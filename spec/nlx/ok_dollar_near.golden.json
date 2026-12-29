@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "result_type": "bool",
+  "ast": "(>:bool (call near:number Speaker:ref 'Enemy':string 1500:number) 0:number)",
+  "formatted": "near(Speaker, 'Enemy', 1500) > 0",
+  "program": {
+  "version": 1,
+  "env_hash": "51eb90104768f8df",
+  "result": "bool",
+  "max_stack": 3,
+  "ops": [
+    {"op": "load_slot", "a": 4, "b": 0, "span": [5, 7]},
+    {"op": "push_const", "a": 0, "b": 0, "span": [14, 7]},
+    {"op": "push_const", "a": 0, "b": 1, "span": [23, 4]},
+    {"op": "call", "a": 5, "b": 3, "span": [0, 28]},
+    {"op": "push_const", "a": 0, "b": 2, "span": [31, 1]},
+    {"op": "gt", "a": 0, "b": 0, "span": [0, 32]}
+  ],
+  "constants": ["str#0", "1500", "0"],
+  "strings": ["Enemy"]
+},
+  "evals": [
+    {"slots": "", "status": "ok", "value": "true"}
+  ]
+}
