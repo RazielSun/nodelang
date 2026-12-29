@@ -222,10 +222,12 @@ namespace nlxtest
 			if (f.spec == "sum") { out.kind = nx::type_kind::number; for (uint8_t i = 0; i < argc; ++i) out.n += args[i].n; return true; }
 			if (f.spec.rfind("const:", 0) == 0)
 			{
-				const std::string v = f.spec.substr(6);
-				if (v == "true" || v == "false") { out.kind = nx::type_kind::bool_; out.b = v == "true"; }
-				else if (v == "none") out.kind = nx::type_kind::none;
-				else { out.kind = nx::type_kind::number; out.n = std::strtod(v.c_str(), nullptr); }
+				// No std::string here: MSVC debug builds allocate for any string, and this host runs inside the
+				// "evaluation allocates nothing" check.
+				const char* v = f.spec.c_str() + 6;
+				if (!std::strcmp(v, "true") || !std::strcmp(v, "false")) { out.kind = nx::type_kind::bool_; out.b = !std::strcmp(v, "true"); }
+				else if (!std::strcmp(v, "none")) out.kind = nx::type_kind::none;
+				else { out.kind = nx::type_kind::number; out.n = std::strtod(v, nullptr); }
 				return true;
 			}
 			return false;
