@@ -38,4 +38,8 @@ The version lives in `include/nodelang/version.hpp`. A release moves *Unreleased
 `## X.Y.Z - YYYY-MM-DD` and pushes the tag `vX.Y.Z`; the `release` workflow checks that the three agree, builds the VS Code
 packages and opens a draft GitHub release.
 
+**Where a pull request goes.** This repository is exported from a private one, where nodelang is developed. Pull requests
+are welcome: a merged one is applied there and comes back with the next export, so its commit here may be replaced by
+the export's.
+
 Contributions are licensed under [MIT](LICENSE).
