@@ -530,14 +530,14 @@ namespace
 		{
 			st.span = span(first.start, end);
 			// The `##` lines directly above, top to bottom; a blank line in between detaches them
-			std::vector<const std::string*> doc;
+			std::vector<const std::string*> above;
 			for (uint32_t l = st.span.line; l > 1;)
 			{
 				const auto it = doc_lines.find(--l);
 				if (it == doc_lines.end()) break;
-				doc.push_back(&it->second);
+				above.push_back(&it->second);
 			}
-			for (size_t k = doc.size(); k-- > 0;) { st.doc += *doc[k]; if (k) st.doc += '\n'; }
+			for (size_t k = above.size(); k-- > 0;) { st.doc += *above[k]; if (k) st.doc += '\n'; }
 			if (st.kind == StatementKind::Node)
 				for (const Statement& o : out)
 					if (o.kind == StatementKind::Node && o.name == st.name) { error("duplicate node name '" + st.name + "'", first.start, first.end); break; }
@@ -971,7 +971,7 @@ namespace write
 
 // NLX (nlx.hpp): the compiler is compiled in this translation unit. The runtime half (environment identity and VM) joins
 // it unless the host builds nlx_runtime.cpp into another binary (a separate runtime module sets
-// NODELANG_SPLIT_RUNTIME for its NodeLangCompiler module).
+// NODELANG_SPLIT_RUNTIME in the binary that holds the compiler).
 #include "nlx.cpp"
 #ifndef NODELANG_SPLIT_RUNTIME
 #include "nlx_runtime.cpp"
