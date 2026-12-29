@@ -28,7 +28,7 @@ test('a broken profile names the problem', () => {
 
 test('the shipped AniMantis profile is found through its package.json, without activating anything', () => {
 	const pkg = JSON.parse(readFileSync(join(animantisDir, 'package.json'), 'utf8'));
-	const scan = scanProfiles([{ id: 'local.animantis-vscode', extensionPath: animantisDir, packageJSON: pkg }, { id: 'other', extensionPath: '/x', packageJSON: {} }]);
+	const scan = scanProfiles([{ id: 'razielsun.animantis-vscode', extensionPath: animantisDir, packageJSON: pkg }, { id: 'other', extensionPath: '/x', packageJSON: {} }]);
 	assert.deepEqual(scan.problems, []);
 	assert.ok(scan.profiles.get('animantis'));
 	assert.ok(scan.schemas.get('animantis')?.types.has('state_machine'), 'the schema rides along');
